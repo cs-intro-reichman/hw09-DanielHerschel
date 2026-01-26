@@ -85,8 +85,6 @@ public class LanguageModel {
 	char getRandomChar(List probs) {
 		double rand = randomGenerator.nextDouble();
 
-        System.out.println(rand + " " + probs);
-
         ListIterator iterator = probs.listIterator(0);
         while (iterator.hasNext()) {
             CharData cd = iterator.next();
